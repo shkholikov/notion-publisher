@@ -109,7 +109,7 @@ def build_daily_status(notion_data: dict) -> str:
         return (
             "📊 Daily Team Status\n\n"
             "🔴 Overdue tasks | 🟡 Tasks for today\n\n"
-            "No tasks assigned for any team member today 🎉\n\n"
+            "No overdue tasks or tasks assigned for any team member today 🎉\n\n"
             "[Open in Notion](https://www.notion.so/shkholikov/ITHINK-TEAM-3c5a8e5e795248518acefb147e0d0cac)"
         )
 
