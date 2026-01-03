@@ -129,7 +129,7 @@ def build_daily_status(notion_data: dict) -> str:
 
     lines.append("")
     lines.append(
-        "[Open in Notion](https://www.notion.so/shkholikov/ITHINK-TEAM-3c5a8e5e795248518acefb147e0d0cac)")
+        "[Open in Notion](https://www.notion.so/ITHINK-TEAM-2ddeb36511be81b08b7cd6b90080d440)")
 
     return "\n".join(lines)
 
